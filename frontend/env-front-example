@@ -1,0 +1,3 @@
+VITE_BACKEND_URL=http://localhost:8080
+VITE_GOOGLE_MACROS_URL="https://script.google.com/macros/s/somelink/exec"
+VITE_PASSWORD_INSERT_WORDS="somepass"
